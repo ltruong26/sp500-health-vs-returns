@@ -1,6 +1,6 @@
 # Does Financial Health Predict Stock Returns? S&P 500, 2024–2025
 
-**Lisa Truong** · M.A. Applied Economics, San José State University
+**Lisa Truong** · San José State University
 
 ## Question
 Did S&P 500 companies with stronger financial health in their most recent annual report (published before November 2024) beat the market over the following year?
@@ -25,7 +25,7 @@ Excess return = stock return minus SPY return over the same window. Ratios are w
 ## Key Results
 - SPY returned **20.9%**; only **29.6%** of sample companies beat it.
 - **Baseline OLS:** no health ratio is significant at 5%; the four ratios are not jointly significant (F = 1.55, p = 0.19). R² = 0.14.
-- **Sectors matter more:** relative to Utilities, Basic Materials, Consumer Defensive, Healthcare, and Real Estate underperformed by about 28–32 percentage points (p < 0.05).
+- **Sectors also matter:** relative to Utilities, Basic Materials, Consumer Defensive, Healthcare, and Real Estate underperformed by about 28–32 percentage points (p < 0.05).
 - **Robustness:** excess returns are extremely skewed (skewness ≈ 10; one firm above +1,200%). After limiting the influence of extreme winners, **profit margin is negatively and significantly related to excess returns** (winsorized: −0.76, p = 0.03; trimmed: −0.60, p = 0.02; median regression: −0.65, p = 0.001). More profitable firms underperformed in this period.
 - **Interpretation:** the period rewarded high-growth, lower-margin firms (half of the top 10 performers had negative margins). Survivorship bias from using a post-period constituent list likely contributes.
 
